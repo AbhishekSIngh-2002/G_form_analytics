@@ -46,8 +46,8 @@ Consolidate both the result , i.e, bar graph along with executive and gemini sum
 
 # Tech Stack & Libraries
 Python<br>
-Pandas – data processing<br>
-Matplotlib / Seaborn – visualizations<br>
-AFINN – sentiment scoring<br>
+Pandas<br>
+Matplotlib-Visualizations<br>
+AFINN – Sentiment Scoring<br>
 Gemini API – AI-based summarization<br>
-Jupyter Notebook or .py scripts<br>
+Jupyter Notebook<br>
